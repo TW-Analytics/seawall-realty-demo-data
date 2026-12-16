@@ -1,1 +1,45 @@
 city,year,house_price_index_2000_100,median_household_income
+Norfolk,2015,177.38,45094.0
+Norfolk,2016,179.92,45809.0
+Norfolk,2017,183.62,48218.0
+Norfolk,2018,190.57,48519.0
+Norfolk,2019,197.22,52437.0
+Norfolk,2020,206.22,51401.0
+Norfolk,2021,228.97,56951.0
+Norfolk,2022,257.77,60030.0
+Norfolk,2023,277.37,61098.0
+Norfolk,2024,286.86,64281.0
+Norfolk,2025,301.04,
+Virginia Beach,2015,187.17,67032.0
+Virginia Beach,2016,191.55,70596.0
+Virginia Beach,2017,196.14,72126.0
+Virginia Beach,2018,200.35,76520.0
+Virginia Beach,2019,207.07,78491.0
+Virginia Beach,2020,215.14,73961.0
+Virginia Beach,2021,235.82,81364.0
+Virginia Beach,2022,267.28,83066.0
+Virginia Beach,2023,286.43,90275.0
+Virginia Beach,2024,304.1,93989.0
+Virginia Beach,2025,319.98,
+Chesapeake,2015,177.53,67296.0
+Chesapeake,2016,181.28,71998.0
+Chesapeake,2017,186.77,75529.0
+Chesapeake,2018,191.23,78846.0
+Chesapeake,2019,197.9,77361.0
+Chesapeake,2020,204.0,80402.0
+Chesapeake,2021,226.31,87057.0
+Chesapeake,2022,254.43,87127.0
+Chesapeake,2023,270.46,91582.0
+Chesapeake,2024,290.86,90226.0
+Chesapeake,2025,301.09,
+Suffolk,2015,160.56,61171.0
+Suffolk,2016,163.84,65025.0
+Suffolk,2017,172.27,68961.0
+Suffolk,2018,173.61,69753.0
+Suffolk,2019,180.87,77847.0
+Suffolk,2020,188.97,72264.0
+Suffolk,2021,208.53,78090.0
+Suffolk,2022,241.13,81858.0
+Suffolk,2023,257.92,81297.0
+Suffolk,2024,279.24,93557.0
+Suffolk,2025,290.31,
