@@ -1,0 +1,37 @@
+name: Refresh demo data
+
+# Runs every Monday morning (06:37 US Eastern in winter) and on demand.
+on:
+  schedule:
+    - cron: "37 11 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Fetch public data from FRED
+        run: python generator/fetch_public.py data
+        continue-on-error: true
+      - name: Generate synthetic data
+        run: python generator/generate.py --as-of "$(TZ=America/New_York date +%F)" --out data
+      - name: Commit refreshed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Refresh demo data $(TZ=America/New_York date +%F)"
+            git push
+          fi
