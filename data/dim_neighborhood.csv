@@ -1,0 +1,31 @@
+neighborhood_id,neighborhood,city,flood_share
+NOR-GHE,Ghent,Norfolk,0.1
+NOR-LAR,Larchmont,Norfolk,0.35
+NOR-COL,Colonial Place,Norfolk,0.3
+NOR-OCV,Ocean View,Norfolk,0.55
+NOR-EBE,East Beach,Norfolk,0.7
+NOR-PKP,Park Place,Norfolk,0.05
+NOR-WRD,Wards Corner,Norfolk,0.05
+NOR-EDG,Edgewater,Norfolk,0.65
+NOR-FMP,Fairmount Park,Norfolk,0.05
+VB-NEND,North End,Virginia Beach,0.3
+VB-GRN,Great Neck,Virginia Beach,0.15
+VB-HIL,Hilltop,Virginia Beach,0.05
+VB-KEM,Kempsville,Virginia Beach,0.03
+VB-RMF,Red Mill,Virginia Beach,0.03
+VB-SAN,Sandbridge,Virginia Beach,0.8
+VB-BAY,Bayside,Virginia Beach,0.2
+VB-SAL,Salem,Virginia Beach,0.03
+VB-LYN,Lynnhaven,Virginia Beach,0.25
+CHE-GBR,Great Bridge,Chesapeake,0.05
+CHE-GRE,Greenbrier,Chesapeake,0.03
+CHE-HIC,Hickory,Chesapeake,0.05
+CHE-WBR,Western Branch,Chesapeake,0.1
+CHE-DCR,Deep Creek,Chesapeake,0.1
+CHE-SNO,South Norfolk,Chesapeake,0.2
+CHE-GRA,Grassfield,Chesapeake,0.03
+SUF-HBV,Harbour View,Suffolk,0.15
+SUF-NSU,North Suffolk,Suffolk,0.05
+SUF-DTN,Downtown Suffolk,Suffolk,0.05
+SUF-HOL,Holland,Suffolk,0.03
+SUF-KFK,Kings Fork,Suffolk,0.03
